@@ -1,2 +1,1 @@
-#[path = "main.rs"]
-pub mod app;
+pub mod board;

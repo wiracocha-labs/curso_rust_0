@@ -1,4 +1,4 @@
-use tetris::app::{five, texto};
+use tetris::prueba::{five, texto};
 
 #[test]
 fn five_devuelve_cinco() {
